@@ -3,6 +3,11 @@ name = "notepad-lite"
 version = "1.0.0"
 edition = "2021"
 
+[package.metadata.release-manager]
+file-types = [
+    { extension = "txt" },
+]
+
 [[bin]]
 name = "Notepad"
 path = "src/main.rs"
