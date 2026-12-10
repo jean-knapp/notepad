@@ -1,9 +1,9 @@
 # Notepad Lite
 
 <!-- release-manager:download -->
-[![Download Notepad 1.0.0](https://img.shields.io/badge/Download-v1.0.0-005FB8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/jean-knapp/notepad/releases/download/v1.0.0/Notepad-win-Setup.exe)
+[![Download Notepad 1.0.1](https://img.shields.io/badge/Download-v1.0.1-005FB8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/jean-knapp/notepad/releases/download/v1.0.1/Notepad-win-Setup.exe)
 
-[Notepad-win-Setup.exe](https://github.com/jean-knapp/notepad/releases/download/v1.0.0/Notepad-win-Setup.exe) · Windows installer, version 1.0.0
+[Notepad-win-Setup.exe](https://github.com/jean-knapp/notepad/releases/download/v1.0.1/Notepad-win-Setup.exe) · Windows installer, version 1.0.1
 <!-- /release-manager:download -->
 
 **Notepad Lite is a tiny clone of the Windows 11 Notepad, without the AI features.** It looks and
