@@ -1,0 +1,5 @@
+/target/
+/target-test/
+__pycache__/
+
+*.local.md
