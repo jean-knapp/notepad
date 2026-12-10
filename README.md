@@ -1,12 +1,12 @@
 # Notepad Lite
 
 **Notepad Lite is a tiny clone of the Windows 11 Notepad, without the AI features.** It looks and
-works like the original, in a single 149 KB executable written in Rust directly against Win32, with
+works like the original, in a single 162 KB executable written in Rust directly against Win32, with
 no C runtime and no UI framework.
 
 ![Notepad Lite with the File menu open](docs/screenshot.png)
 
-- **Tiny.** One 149 KB `.exe` that needs only what ships with Windows.
+- **Tiny.** One 162 KB `.exe` that needs only what ships with Windows.
 - **Light on memory.** About 3 MB of private memory with a small file open, against about 104 MB
   for Windows Notepad. A 10 MB file takes about 30 MB.
 - **Familiar.** Tabs, Mica title bar, animated menus, light and dark themes.
@@ -30,6 +30,7 @@ no C runtime and no UI framework.
 - Markdown editing with a formatting toolbar and a formatted view
 - Spell check, printing and page setup
 - Settings for theme, font, startup behaviour and more
+- Installs with a setup program and updates itself from GitHub releases
 
 ## Build from source
 

@@ -8,6 +8,7 @@ extern crate alloc;
 
 #[macro_use]
 mod sys;
+mod update;
 mod chrome;
 mod config;
 mod dialog;
@@ -1715,7 +1716,12 @@ unsafe fn run() -> i32 {
     let mut new_window = false;
     let mut print = false;
     let mut files = Vec::new();
-    for arg in arguments() {
+    let args = arguments();
+    // Install hooks and the update check do their job and quit without a window.
+    if update::startup(&args) {
+        return 0;
+    }
+    for arg in args {
         match arg.as_str() {
             "--new-window" => new_window = true,
             "/p" | "/P" | "/pt" | "/PT" => print = true,
@@ -1745,6 +1751,9 @@ unsafe fn run() -> i32 {
         }
     }
 
+    if !print {
+        update::launched(primary);
+    }
     LoadLibraryW(wide("Msftedit.dll").as_ptr());
     let icon = LoadIconW(instance(), 1 as *const u16);
     register(&class, Some(main_proc), CS_DBLCLKS, icon);
@@ -1849,6 +1858,7 @@ unsafe fn run() -> i32 {
         TranslateMessage(&msg);
         DispatchMessageW(&msg);
     }
+    update::closing(&["NotepadLite:", &profile].concat());
     msg.wParam as i32
 }
 

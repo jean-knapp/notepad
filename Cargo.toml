@@ -4,6 +4,9 @@ version = "1.0.0"
 edition = "2021"
 
 [package.metadata.release-manager]
+# The program installs and updates itself through Velopack (src/update.rs), without
+# the velopack library.
+updater = "built-in"
 file-types = [
     { extension = "txt" },
 ]
